@@ -72,7 +72,8 @@ reboot
 nvidia-smi
 ```
 
-![image](https://github.com/user-attachments/assets/5a5b303c-68cb-4c61-a61a-d9bd04eaf3bc)
+<img width="1009" height="509" alt="image" src="https://github.com/user-attachments/assets/7ee37be4-a454-4f23-81ea-d1fdf2c3c1b0" />
+
 
 
 9. install nvidia cuda tool kit
@@ -84,7 +85,8 @@ sudo apt install nvidia-cuda-toolkit -y
 ```
 nvcc --version
 ```
-![image](https://github.com/user-attachments/assets/de254f8a-5c0a-47f9-a508-b5e6ac3a8074)
+<img width="581" height="151" alt="image" src="https://github.com/user-attachments/assets/6559faab-2b7a-44d7-a654-448582f2129d" />
+
 
 
 11. install nvidia container tool kit
@@ -124,18 +126,21 @@ sudo apt full-upgrade -y
 ```
 sudo docker run -it --gpus all nvidia/cuda:12.2.2-devel-ubuntu20.04 nvidia-smi
 ```
-![image](https://github.com/user-attachments/assets/f5c6c7dd-764d-4f6d-a5c4-ccf59a088152)
+<img width="1233" height="809" alt="image" src="https://github.com/user-attachments/assets/433d07d7-3202-4049-8a01-96ad06c09e18" />
+
 
 2. checking th `nvcc --version` inside the container
 ```
 sudo docker run -it --gpus all nvidia/cuda:12.2.2-devel-ubuntu20.04 nvcc --version
 ```
-![image](https://github.com/user-attachments/assets/459f07c0-4025-44c0-8dba-49a3a0c4c120)
+<img width="1226" height="514" alt="image" src="https://github.com/user-attachments/assets/a3d3ec74-6d1b-4f10-8323-4afa0e0c58a7" />
+
 
 
 
 ------------------------------------------------------------------------------------------
-<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/81d193a7-f090-4f8d-9917-cc796c19caf1" />
+<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/39318c5a-7aa2-462a-a3fb-b666ed36cbf2" />
+
 
 
   
