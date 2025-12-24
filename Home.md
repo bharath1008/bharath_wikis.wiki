@@ -1,1 +1,1 @@
-Welcome to the bharath_wikis wiki!
+Welcome to the bharath wiki!
