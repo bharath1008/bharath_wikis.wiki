@@ -1,11 +1,11 @@
-### **Nvidia Driver Update Guideline for Ubuntu**
+[text](url)### **Nvidia Driver Update Guideline for Ubuntu**
 
 1. make `WaylandEnable=false`
 ```
 nano /etc/gdm3/custom.conf
 ```
+<img width="635" height="327" alt="image" src="https://github.com/user-attachments/assets/dcb8b99c-fea3-4517-baf8-70c3daeb843b" />
 
-![image](https://github.com/user-attachments/assets/a3249dbc-3c88-4a47-a422-9d7092316864)
 
 2. check for `nouveau` drivers
 ```
