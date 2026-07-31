@@ -30,7 +30,7 @@ cd
 cd PaddleX
 python3 prepare_face_data.py --input_dir crops/ --output_dir face_rec_dataset
 ```
-<img width="1441" height="154" alt="image" src="https://github.com/user-attachments/assets/4639bde1-15dc-4218-abdf-7d3089ae79c2" />
+<img width="1441" height="154" alt="image" src="https://github.com/user-attachments/assets/a375e2f1-7cf9-471c-b17c-f5761902f3fe" />
 
 
 **Output**:
@@ -71,7 +71,8 @@ command to check the dataset is proper or not :
 python main.py -c paddlex/configs/modules/face_feature/MobileFaceNet.yaml -o Global.mode=check_dataset -o Global.dataset_dir=face_rec_dataset
 ```
 
-<img width="1899" height="84" alt="image" src="https://github.com/user-attachments/assets/c34b2443-7b3c-4552-bc31-9f33e5648e44" />
+<img width="1899" height="84" alt="image" src="https://github.com/user-attachments/assets/0060496b-ce22-47a3-9c45-5b6a6f37550a" />
+
 
 ## 5. Train the Model
 Train the recognition model using the prepared dataset and configuration.
@@ -81,7 +82,8 @@ python main.py -c paddlex/configs/modules/face_feature/MobileFaceNet.yaml -o Glo
 ```
 
 - Edit the configuration file to adjust training parameters (e.g., learning rate, batch size).
-<img width="1893" height="869" alt="image" src="https://github.com/user-attachments/assets/8ed9f3ba-4568-4b37-a53d-fec6b75797e4" />
+<img width="1893" height="869" alt="image" src="https://github.com/user-attachments/assets/3e496fef-eabf-435d-8c24-63d9ea77b407" />
+
 
 
 ## 6. Convert Paddle Model to ONNX
@@ -113,7 +115,8 @@ Perform inference on cropped images, rename them based on inference results, and
 ```bash
 python face_similarity.py --model_dir openvino_model --image1 ashwani_12.png --image2 vipin_23.png
 ```
-<img width="1899" height="157" alt="image" src="https://github.com/user-attachments/assets/5d731101-ab94-4173-a69c-8cf04e5edd28" />
+<img width="1899" height="157" alt="image" src="https://github.com/user-attachments/assets/898a8864-035b-457b-8dbd-8fc7edc215d9" />
+
 
 
 ### 8.2 Perform Inference on Cropped Images with `openvino` model on a folder of images to form a similarity matrix
@@ -121,14 +124,16 @@ python face_similarity.py --model_dir openvino_model --image1 ashwani_12.png --i
 ```bash
 python face_similarity_matrix.py --model_dir openvino_model --image_dir output_dataset/val/images/ --output_prefix output/similarity
 ```
-<img width="1895" height="118" alt="image" src="https://github.com/user-attachments/assets/e4b27299-374c-4e72-979b-6ceda3d99f3b" />
+<img width="1895" height="118" alt="image" src="https://github.com/user-attachments/assets/ade2366b-4a14-4a7e-85ab-23740af34fb8" />
+
 
 
 ### 8.3 Perform Inference on Cropped Images with `paddle` model betweenn two images
 ```bash
 python compute_face_similarity.py --model_dir openvino_model --image1 ashwani_12.png --image2 vipin_23.png
 ```
-<img width="1907" height="373" alt="image" src="https://github.com/user-attachments/assets/d0910fc2-3fc1-4ce2-8d0f-b3093a719027" />
+<img width="1907" height="373" alt="image" src="https://github.com/user-attachments/assets/59cfbb60-d5a5-4b11-8f26-f105e234ecc9" />
+
 
 
 ### 8.4 Perform Inference on Cropped Images with `paddle` model on a folder of images to form a similarity matrix
@@ -136,5 +141,6 @@ python compute_face_similarity.py --model_dir openvino_model --image1 ashwani_12
 ```bash
 python compute_similarity_matrix.py --model_dir openvino_model --image_dir output_dataset/val/images/ --output_prefix output/similarity
 ```
-<img width="1890" height="176" alt="image" src="https://github.com/user-attachments/assets/0e9cfaa4-a2df-43ec-b308-48c5be20660e" />
+<img width="1890" height="176" alt="image" src="https://github.com/user-attachments/assets/1a784071-d8f1-4632-bef9-ca65e5b6631d" />
+
 
